@@ -1,18 +1,18 @@
 {
-  "name": "فيض السكينة - لتحفيظ القرآن والأذكار",
-  "short_name": "فيض السكينة",
-  "description": "تطبيق روحاني لتحفيظ القرآن الكريم والرقية الشرعية والأذكار صوتاً وصورة",
+  "name": "الكلام الطيب - لتحفيظ القرآن والأذكار",
+  "short_name": "الكلام الطيب",
+  "description": "تطبيق لتحفيظ القرآن الكريم والرقية الشرعية والأذكار صوتاً وصورة",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
   "lang": "ar",
   "dir": "rtl",
-  "background_color": "#f7f5ef",
-  "theme_color": "#1b5e4a",
+  "background_color": "#faf6ee",
+  "theme_color": "#b45309",
   "icons": [
     {
-      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='110' fill='%231b5e4a'/><circle cx='256' cy='256' r='130' fill='none' stroke='%23e8d8a8' stroke-width='20'/><text x='256' y='295' font-size='150' text-anchor='middle' fill='%23ffffff' font-family='serif'>ن</text></svg>",
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='110' fill='%23b45309'/><circle cx='256' cy='256' r='135' fill='none' stroke='%23fef3c7' stroke-width='20'/><text x='256' y='298' font-size='145' text-anchor='middle' fill='%23ffffff' font-family='serif'>ك</text></svg>",
       "sizes": "512x512",
       "type": "image/svg+xml",
       "purpose": "any"
