@@ -12,7 +12,7 @@
   "theme_color": "#b45309",
   "icons": [
     {
-      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='110' fill='%23b45309'/><circle cx='256' cy='256' r='135' fill='none' stroke='%23fef3c7' stroke-width='20'/><text x='256' y='298' font-size='145' text-anchor='middle' fill='%23ffffff' font-family='serif'>ك</text></svg>",
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='112' fill='%23b45309'/><rect x='36' y='36' width='440' height='440' rx='88' fill='none' stroke='%23fde68a' stroke-width='8'/><path d='M256 146 C214 128 148 134 114 156 V366 C148 344 214 338 256 356 Z' fill='%23ffffff' stroke='%23fef3c7' stroke-width='6'/><path d='M256 146 C298 128 364 134 398 156 V366 C364 344 298 338 256 356 Z' fill='%23fffdf7' stroke='%23fef3c7' stroke-width='6'/><line x1='256' y1='146' x2='256' y2='362' stroke='%23d97706' stroke-width='10' stroke-linecap='round'/><line x1='142' y1='200' x2='228' y2='192' stroke='%23d97706' stroke-width='7' stroke-linecap='round'/><line x1='142' y1='242' x2='228' y2='234' stroke='%23b45309' stroke-width='7' stroke-linecap='round'/><line x1='142' y1='284' x2='210' y2='278' stroke='%23d97706' stroke-width='7' stroke-linecap='round'/><line x1='284' y1='192' x2='370' y2='200' stroke='%23d97706' stroke-width='7' stroke-linecap='round'/><line x1='284' y1='234' x2='370' y2='242' stroke='%23b45309' stroke-width='7' stroke-linecap='round'/><line x1='284' y1='278' x2='352' y2='284' stroke='%23d97706' stroke-width='7' stroke-linecap='round'/></svg>",
       "sizes": "512x512",
       "type": "image/svg+xml",
       "purpose": "any"
